@@ -27,7 +27,7 @@ Atualmente, estou mergulhado no mundo da automação, robótica e sistemas embar
 
 ## 📫 Vamos nos conectar?
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/joaquim-undefined-15148a3b5/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/joaquim-renato-15148a3b5/)
 [![E-mail](https://img.shields.io/badge/-Email-D14836?style=flat&logo=Gmail&logoColor=white)](mailto:[joaquimrenato324@gmail.com])
 
 ---
